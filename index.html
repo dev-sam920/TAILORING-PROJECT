@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StitchCraft - Premium Tailoring Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-pattern {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1598703101739-7f1e8b71dc36?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .fabric-pattern {
+            background-image: url('https://images.unsplash.com/photo-1534214526114-0ea4d47b04f2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .tailor-icon {
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover .tailor-icon {
+            transform: scale(1.1);
+            color: #8B5A2B;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-10">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <i class="fas fa-cut text-3xl text-amber-800 mr-2"></i>
+                    <span class="text-xl font-bold text-amber-800">StitchCraft</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-800 hover:text-amber-700">Home</a>
+                    <a href="#services" class="text-gray-800 hover:text-amber-700">Services</a>
+                    <a href="#about" class="text-gray-800 hover:text-amber-700">About</a>
+                    <a href="#testimonials" class="text-gray-800 hover:text-amber-700">Testimonials</a>
+                    <a href="#contact" class="text-gray-800 hover:text-amber-700">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-btn">
+                    <i class="fas fa-bars text-2xl text-gray-800"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden mt-4" id="mobile-menu">
+                <a href="#home" class="block py-2 text-gray-800 hover:text-amber-700">Home</a>
+                <a href="#services" class="block py-2 text-gray-800 hover:text-amber-700">Services</a>
+                <a href="#about" class="block py-2 text-gray-800 hover:text-amber-700">About</a>
+                <a href="#testimonials" class="block py-2 text-gray-800 hover:text-amber-700">Testimonials</a>
+                <a href="#contact" class="block py-2 text-gray-800 hover:text-amber-700">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern min-h-screen flex items-center justify-center text-white pt-16">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Bespoke Tailoring <br> For The Modern Individual</h1>
+            <p class="text-xl md:text-2xl mb-8">Custom-fit clothing crafted with precision and passion</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#contact"
+                    class="bg-amber-700 hover:bg-amber-800 text-white px-8 py-3 rounded-full font-semibold transition duration-300">Book
+                    a Consultation</a>
+                <a href="#services"
+                    class="bg-white hover:bg-gray-100 text-amber-800 px-8 py-3 rounded-full font-semibold transition duration-300">Our
+                    Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Tailoring Services</h2>
+                <div class="w-24 h-1 bg-amber-700 mx-auto"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">From alterations to complete custom garments, we provide
+                    comprehensive tailoring solutions for all your clothing needs.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-tshirt tailor-icon text-3xl text-amber-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Custom Suits</h3>
+                    <p class="text-gray-600">Handcrafted suits tailored to your exact measurements and style
+                        preferences, using premium fabrics from around the world.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-female tailor-icon text-3xl text-amber-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Bridal Alterations</h3>
+                    <p class="text-gray-600">Expert alterations to ensure your wedding dress fits perfectly, with
+                        delicate attention to detail and craftsmanship.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-sliders-h tailor-icon text-3xl text-amber-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Alterations & Repairs</h3>
+                    <p class="text-gray-600">Professional alterations for all types of garments, from hemming pants to
+                        taking in jackets, with quick turnaround times.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-vest tailor-icon text-3xl text-amber-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Formal Wear</h3>
+                    <p class="text-gray-600">Custom tuxedos, dress shirts, and formal accessories for special occasions,
+                        designed to make you stand out.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-child tailor-icon text-3xl text-amber-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Children's Clothing</h3>
+                    <p class="text-gray-600">Specialized tailoring for children's garments, ensuring comfort and style
+                        for your little ones.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-umbrella tailor-icon text-3xl text-amber-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Costume Design</h3>
+                    <p class="text-gray-600">Custom costumes for theater, film, or special events, created with
+                        attention to historical accuracy or creative vision.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <img src="https://images.unsplash.com/photo-1602810319428-019690571334?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Master Tailor at Work" class="rounded-lg shadow-xl floating">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Our Story</h2>
+                    <div class="w-24 h-1 bg-amber-700 mb-6"></div>
+                    <p class="text-gray-600 mb-4">Founded in 2025, StitchCraft has been providing exceptional tailoring
+                        services for over 10 years. Our master tailor, Mr. James Wilson, learned the craft from his
+                        father and has perfected his skills through decades of experience.</p>
+                    <p class="text-gray-600 mb-6">We believe that clothing should fit perfectly and reflect your
+                        personal style. Every garment we create or alter receives the same attention to detail and
+                        commitment to quality that we would expect for ourselves.</p>
+                    <div class="flex items-center">
+                        <div class="mr-4">
+                            <i class="fas fa-award text-4xl text-amber-700"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Award Winning Tailors</h4>
+                            <p class="text-gray-600">Recognized by the National Tailors Guild for excellence in
+                                craftsmanship</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fabric  Section -->
+    <section class="fabric-pattern py-20 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Premium Fabric Selection</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto">We source only the finest fabrics from Italy, England, and Japan,
+                offering you unparalleled quality and comfort.</p>
+            <a href="#contact"
+                class="inline-block bg-white hover:bg-gray-100 text-amber-800 px-8 py-3 rounded-full font-semibold transition duration-300">View
+                Our Fabric Catalog</a>
+        </div>
+    </section>
+
+    <!--  Gallery Section -->
+    <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Design Gallery</h2>
+                <div class="w-24 h-1 bg-amber-700 mx-auto"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Explore our collection of bespoke designs and get
+                    inspired for your next custom garment.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Design 1 -->
+                <div class="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                    <img src=" alt=" Classic Navy Suit" class="w-full h-64 object-cover">
+                    <div class="bg-white p-4">
+                        <h3 class="font-bold text-lg mb-2">Classic Navy Suit</h3>
+                        <p class="text-gray-600">Perfect for business or formal occasions</p>
+                    </div>
+                </div>
+
+                <!-- Design 2 -->
+                <div class="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2076&q=80"
+                        alt="Elegant Evening Gown" class="w-full h-64 object-cover">
+                    <div class="bg-white p-4">
+                        <h3 class="font-bold text-lg mb-2">Elegant Evening Gown</h3>
+                        <p class="text-gray-600">Hand-beaded details with flowing silhouette</p>
+                    </div>
+                </div>
+
+                <!-- Design 3 -->
+                <div class="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80"
+                        alt="Modern Casual Blazer" class="w-full h-64 object-cover">
+                    <div class="bg-white p-4">
+                        <h3 class="font-bold text-lg mb-2">Modern Casual Blazer</h3>
+                        <p class="text-gray-600">Structured yet comfortable for everyday wear</p>
+                    </div>
+                </div>
+
+                <!-- Design 4 -->
+                <div class="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80"
+                        alt="Tailored Cocktail Dress" class="w-full h-64 object-cover">
+                    <div class="bg-white p-4">
+                        <h3 class="font-bold text-lg mb-2">Tailored Cocktail Dress</h3>
+                        <p class="text-gray-600">Perfect fit for special occasions</p>
+                    </div>
+                </div>
+
+                <!-- Design 5 -->
+                <div class="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Three-Piece Suit" class="w-full h-64 object-cover">
+                    <div class="bg-white p-4">
+                        <h3 class="font-bold text-lg mb-2">Three-Piece Suit</h3>
+                        <p class="text-gray-600">Traditional craftsmanship with modern details</p>
+                    </div>
+                </div>
+
+                <!-- Design 6 -->
+                <div class="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Summer Linen Suit" class="w-full h-64 object-cover">
+                    <div class="bg-white p-4">
+                        <h3 class="font-bold text-lg mb-2">Summer Linen Suit</h3>
+                        <p class="text-gray-600">Breathable fabric for warm weather elegance</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#contact"
+                    class="inline-block bg-amber-700 hover:bg-amber-800 text-white px-8 py-3 rounded-full font-semibold transition duration-300">Request
+                    Custom Design</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">What Our Clients Say</h2>
+                <div class="w-24 h-1 bg-amber-700 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-gray-50 p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <!-- <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sarah Johnson"
+                                class="w-full h-full object-cover">
+                        </div> -->
+                        <div>
+                            <h4 class="font-bold">Sarah Olamide</h4>
+                            <p class="text-gray-600 text-sm">Wedding Client</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"The alterations to my wedding dress were absolutely perfect! They
+                        listened to exactly what I wanted and delivered beyond my expectations. I felt like a princess
+                        on my big day thanks to their incredible work."</p>
+                    <div class="flex text-amber-500">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card bg-gray-50 p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <!-- <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Michael Chen"
+                                class="w-full h-full object-cover">
+                        </div> -->
+                        <div>
+                            <h4 class="font-bold">Ruby Grace</h4>
+                            <p class="text-gray-600 text-sm">Business Client</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"As someone who struggles to find suits that fit properly off the
+                        rack, StitchCraft has been a game-changer. My custom suit fits like a dream and gets compliments
+                        every time I wear it. Worth every penny!"</p>
+                    <div class="flex text-amber-500">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card bg-gray-50 p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <!-- <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily Rodriguez"
+                                class="w-full h-full object-cover">
+                        </div> -->
+                        <div>
+                            <h4 class="font-bold">Olayemi Taiwo</h4>
+                            <p class="text-gray-600 text-sm">Regular Client</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"I've been coming to StitchCraft for years for all my alteration
+                        needs. They've saved so many of my favorite clothes that didn't fit quite right. Fast,
+                        affordable, and always perfect results. I wouldn't go anywhere else!"</p>
+                    <div class="flex text-amber-500">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <div class="w-24 h-1 bg-amber-700 mx-auto"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Ready to create your perfect garment? Schedule a
+                    consultation or visit our studio.</p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row">
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="mr-4 mt-1">
+                                <i class="fas fa-map-marker-alt text-2xl text-amber-700"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Our Studio</h4>
+                                <p class="text-gray-600">123 Tailor Street, Fashion District<br>General behind lautech</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="mr-4 mt-1">
+                                <i class="fas fa-phone-alt text-2xl text-amber-700"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Phone</h4>
+                                <p class="text-gray-600">07012069711</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="mr-4 mt-1">
+                                <i class="fas fa-envelope text-2xl text-amber-700"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Email</h4>
+                                <p class="text-gray-600">olaleyesamuel426@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="mr-4 mt-1">
+                                <i class="fas fa-clock text-2xl text-amber-700"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Hours</h4>
+                                <p class="text-gray-600">Monday - Friday: 9am - 6pm<br>Saturday: 10am - 4pm<br>Sunday:
+                                    Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="text-2xl font-bold mt-12 mb-6">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-amber-700 hover:bg-amber-800 text-white rounded-full flex items-center justify-center transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-amber-700 hover:bg-amber-800 text-white rounded-full flex items-center justify-center transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-amber-700 hover:bg-amber-800 text-white rounded-full flex items-center justify-center transition duration-300">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2">
+                    <h3 class="text-2xl font-bold mb-6">Book a Consultation</h3>
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="first-name" class="block text-gray-700 mb-2">First Name</label>
+                                <input type="text" id="first-name"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-amber-500">
+                            </div>
+                            <div>
+                                <label for="last-name" class="block text-gray-700 mb-2">Last Name</label>
+                                <input type="text" id="last-name"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-amber-500">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email"
+                                class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+
+                        <div>
+                            <label for="phone" class="block text-gray-700 mb-2">Phone</label>
+                            <input type="tel" id="phone"
+                                class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+
+                        <div>
+                            <label for="service" class="block text-gray-700 mb-2">Service Interested In</label>
+                            <select id="service"
+                                class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <option value="">Select a service</option>
+                                <option value="custom-suit">Custom Suit</option>
+                                <option value="bridal">Bridal Alterations</option>
+                                <option value="alterations">Alterations & Repairs</option>
+                                <option value="formal">Formal Wear</option>
+                                <option value="children">Children's Clothing</option>
+                                <option value="costume">Costume Design</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-gray-700 mb-2">Message</label>
+                            <textarea id="message" rows="4"
+                                class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-amber-700 hover:bg-amber-800 text-white px-6 py-3 rounded font-semibold transition duration-300">Submit
+                            Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-cut text-3xl text-amber-500 mr-2"></i>
+                        <span class="text-xl font-bold">StitchCraft</span>
+                    </div>
+                    <p class="text-gray-400">Premium tailoring services with a commitment to quality craftsmanship and
+                        customer satisfaction since 1995.</p>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-amber-500 transition duration-300">Home</a>
+                        </li>
+                        <li><a href="#services"
+                                class="text-gray-400 hover:text-amber-500 transition duration-300">Services</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-amber-500 transition duration-300">About
+                                Us</a></li>
+                        <li><a href="#testimonials"
+                                class="text-gray-400 hover:text-amber-500 transition duration-300">Testimonials</a></li>
+                        <li><a href="#contact"
+                                class="text-gray-400 hover:text-amber-500 transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-amber-500 transition duration-300">Custom
+                                Suits</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-amber-500 transition duration-300">Bridal
+                                Alterations</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-amber-500 transition duration-300">Alterations &
+                                Repairs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-amber-500 transition duration-300">Formal
+                                Wear</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-amber-500 transition duration-300">Children's
+                                Clothing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">Subscribe to receive updates on new fabric arrivals and special
+                        offers.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email"
+                            class="px-4 py-2 w-full rounded-l focus:outline-none text-gray-800">
+                        <button type="submit" class="bg-amber-600 hover:bg-amber-700 px-4 py-2 rounded-r">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 StitchCraft Tailoring. All rights reserved.@olaleye samuel</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top"
+        class="fixed bottom-8 right-8 w-12 h-12 bg-amber-700 text-white rounded-full shadow-lg flex items-center justify-center hidden">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+</body>
+<script src="script.js"></script>
+
+</html>
